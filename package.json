@@ -1,0 +1,47 @@
+{
+  "name": "discord-mcp-server",
+  "version": "1.0.0",
+  "description": "Model Context Protocol (MCP) server enabling AI assistants to interact with Discord through a bot. Send messages, manage channels, and read chat history securely via Docker MCP Gateway.",
+  "type": "module",
+  "main": "dist/index.js",
+  "keywords": [
+    "discord",
+    "mcp",
+    "model-context-protocol",
+    "ai",
+    "bot",
+    "discord-bot",
+    "docker",
+    "typescript",
+    "chat",
+    "messaging"
+  ],
+  "author": "18x Labs",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/mcp-server-discord.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/mcp-server-discord/issues"
+  },
+  "homepage": "https://github.com/your-username/mcp-server-discord#readme",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx watch src/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "discord.js": "^14.14.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.3.0",
+    "tsx": "^4.0.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
